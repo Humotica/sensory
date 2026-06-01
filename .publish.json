@@ -1,0 +1,16 @@
+{
+  "package": "sensory",
+  "registries": {
+    "pypi": {
+      "url": "https://pypi.org/project/sensory/",
+      "version": "0.3.1",
+      "deprecated": false
+    }
+  },
+  "publish": {
+    "pypi": {
+      "command": "cd /srv/jtel-stack/packages/sensory && python -m build && twine upload dist/*",
+      "auth": "~/.pypirc [pypi] token"
+    }
+  }
+}
